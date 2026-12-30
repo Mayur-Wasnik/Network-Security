@@ -2,3 +2,5 @@ python-dotenv
 pandas
 numpy
 scikit-learn
+
+#conda activate .\venv
